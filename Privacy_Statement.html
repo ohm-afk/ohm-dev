@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#16181D">
+  <meta name="description" content="مدينة بليتو | أول سيرفر أردني/عربي بجودة عالية وأسلوب لعب جديد على MTA.">
+
+  <title>الشروط والأحكام وخصوصية البيانات | مدينة بليتو</title>
+  <link rel="icon" href="img/logo.png">
+
+  <!-- خطوط وأيقونات -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    :root {
+      --main-bg: #16181D;
+      --panel-bg: #1e2026;
+      --main-color: #9000FF;
+      --text-color: #fff;
+      --text-muted: #ccc;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Tajawal', sans-serif;
+      background-color: var(--main-bg);
+      color: var(--text-color);
+      line-height: 1.9;
+    }
+
+    /* رأس الموقع */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: var(--panel-bg);
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: 0.3s;
+    }
+    .logo:hover {
+      transform: scale(1.05);
+    }
+    .logo img {
+      width: 40px;
+      height: 40px;
+    }
+    .logo span {
+      font-weight: bold;
+      font-size: 1.3rem;
+      color: var(--main-color);
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .nav-links a:hover {
+      color: var(--main-color);
+    }
+    .dropdown {
+      position: relative;
+    }
+    .dropdown .desc {
+      display: none;
+      position: absolute;
+      background: #222;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      top: 30px;
+      white-space: nowrap;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+    }
+    .dropdown:hover .desc {
+      display: block;
+    }
+
+    /* قسم الخصوصية */
+    #privacy {
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 2.5rem;
+      background: var(--panel-bg);
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(144, 0, 255, 0.2);
+    }
+    #privacy img {
+      display: block;
+      margin: 0 auto 2rem;
+      width: 120px;
+      filter: drop-shadow(0 0 6px rgba(144, 0, 255, 0.4));
+    }
+    #privacy h1 {
+      text-align: center;
+      color: var(--main-color);
+      margin-bottom: 3rem;
+      font-size: 2rem;
+    }
+    .rules .rule {
+      margin-bottom: 2.5rem;
+      transition: 0.3s;
+    }
+    .rules .rule:hover {
+      transform: translateX(-5px);
+    }
+    .rules .rule span {
+      display: block;
+      color: var(--main-color);
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    .rules .rule p {
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--panel-bg);
+      padding: 2rem;
+      margin-top: 3rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      border-top: 1px solid #333;
+    }
+    footer .links {
+      margin-bottom: 1rem;
+    }
+    footer .links a {
+      margin: 0 10px;
+      color: #fff;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    footer .links a:hover {
+      color: var(--main-color);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- شريط التنقل -->
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="img/logo.png" alt="شعار مدينة بليتو">
+        <span>مدينة بليتو</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="Privacy_Statement.html" style="color:var(--main-color)">الشروط والأحكام</a></li>
+        <li><a href="https://discord.gg/udwFF9EQ4M" target="_blank">الديسكورد</a></li>
+        <li class="dropdown">
+          <a href="#">حسابي <i class="bi bi-arrow-down-short"></i></a>
+          <div class="desc">
+            <a href="login.html">تسجيل دخول</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- المحتوى الرئيسي -->
+  <main>
+    <section id="privacy">
+      <img src="img/privcy.png" alt="">
+
+      <h1>الشروط والأحكام وخصوصية البيانات</h1>
+
+      <div class="rules">
+
+        <div class="rule">
+          <span>سياسة الخصوصية</span>
+          <p>
+            يا غالي، دخولك ع موقعنا معناته إنك موافق إنه نجمع شوية بيانات حسب المذكور هون. ممكن نعدل عالسياسة بأي وقت، فراجعها كل فترة.
+          </p>
+        </div>
+
+        <div class="rule">
+          <span>عنوان IP</span>
+          <p>
+            منستعمل عنوان الـ IP عشان نحل مشاكل تقنية ونرتب أمور السيرفر. ما منشوف إيميلك إلا إذا إنت كتبته بإيدك.
+          </p>
+        </div>
+
+        <div class="rule">
+          <span>الكوكيز (Cookies)</span>
+          <p>
+            الكوكيز ملف صغير بينحط ع جهازك إذا وافقت، بيساعدنا نعرف حركة الزوار ونقدملك محتوى مخصص إلك. إذا ما وافقت، بعض الميزات ما رح تشتغل معك.
+          </p>
+        </div>
+
+        <div class="rule">
+          <span>سياسة المتجر</span>
+          <p>
+            كل المشتريات نهائية ومش بترجع. إذا صار معك مشكلة، افتح تذكرة عالديسكورد وبنحلها.
+          </p>
+        </div>
+
+        <div class="rule">
+          <span>استلام المشتريات</span>
+          <p>
+            التسليم أوتوماتيكي وفوري أول ما تفوت عالسيرفر. كل شي بتنحفظ بسجلك وتقدر تشوفه من خلال (F5).
+          </p>
+        </div>
+
+        <div class="rule">
+          <span>قوانين السيرفر (مستوحاة من القوانين الأردنية)</span>
+          <p>
+            • احترام الكل داخل اللعبة – مثل احترامك للناس بالشارع.  
+            • ممنوع الغش أو استخدام برامج غير قانونية – زي ما القانون الأردني بمنع الغش بأي معاملة.  
+            • الخصوصية خط أحمر – ما تطلع على معلومات غيرك ولا تستغلها.  
+            • الالتزام بالنظام العام – ما تعمل فوضى ولا تخرب لعب غيرك.  
+            • ممنوع الإساءة أو التمييز – الكل هون سواسية مثل ما القانون الأردني بحكي.  
+            • في حال مخالفة، الإدارة إلها الحق توقفك أو تعطيك إنذار حسب المخالفة.  
+          </p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer>
+    <div class="links">
+      <a href="index.html">الرئيسية</a> |
+      <a href="Privacy_Statement.html">الشروط والأحكام</a> |
+      <a href="https://discord.gg/udwFF9EQ4M" target="_blank">الديسكورد</a>
+    </div>
+    <p>© 2025 مدينة بليتو - كل الحقوق محفوظة | من عجلون للأردن ولكل الوطن العربي</p>
+  </footer>
+
+</body>
+</html>

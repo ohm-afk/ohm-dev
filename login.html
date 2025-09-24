@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16181D" />
+  <meta name="description" content="تسجيل دخول إلى مدينة بليتو" />
+
+  <link rel="icon" href="img/logo.png" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <title>مدينة بليتو - تسجيل دخول</title>
+
+  <style>
+    body {
+      margin: 0;
+      background-color: #16181D;
+      color: #fff;
+      font-family: "Tajawal", sans-serif;
+    }
+
+    nav {
+      background-color: #1d1f26;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 25px;
+      border-bottom: 2px solid #9000FF;
+    }
+
+    nav .ulg-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    nav .ulg-logo img {
+      width: 45px;
+      height: 45px;
+    }
+
+    nav .ulg-logo span {
+      font-size: 20px;
+      font-weight: 700;
+      color: #9000FF;
+    }
+
+    nav .urls {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav .urls a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav .urls a:hover {
+      color: #9000FF;
+    }
+
+    #Authorize {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: calc(100vh - 80px);
+      background: linear-gradient(180deg, #16181D 0%, #1d1f26 100%);
+    }
+
+    .ulg-login {
+      background-color: #1d1f26;
+      padding: 40px 35px;
+      border-radius: 12px;
+      border: 2px solid #9000FF;
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 0 25px rgba(144, 0, 255, 0.2);
+    }
+
+    .login-heading span {
+      display: block;
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 30px;
+      color: #FFFFFF;
+    }
+
+    .login-data input {
+      width: 100%;
+      padding: 15px;
+      background: #16181D;
+      border: 2px solid #9000FF;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 16px;
+      outline: none;
+      margin-bottom: 20px;
+    }
+
+    .auth-btn button {
+      width: 100%;
+      padding: 15px;
+      background: #9000FF;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: 600;
+      color: #fff;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .auth-btn button:hover {
+      background: #7500cc;
+    }
+
+    .extra-links {
+      margin-top: 15px;
+    }
+
+    .extra-links a {
+      color: #9000FF;
+      text-decoration: none;
+    }
+
+    #notification {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      z-index: 999;
+    }
+
+    .Not {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      background: #1d1f26;
+      border: 2px solid #9000FF;
+      border-radius: 10px;
+      padding: 15px 20px;
+      min-width: 270px;
+      animation: fadeInOut 3s ease-in-out;
+    }
+
+    .Not .icon i {
+      font-size: 28px;
+      color: #9000FF;
+    }
+
+    .Not .msg span {
+      font-size: 18px;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .Not .msg p {
+      font-size: 15px;
+      color: #9000FF;
+      margin: 3px 0 0;
+    }
+
+    @keyframes fadeInOut {
+      0% {
+        opacity: 0;
+        transform: translateY(-15px);
+      }
+
+      10%, 90% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      100% {
+        opacity: 0;
+        transform: translateY(-15px);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div class="ulg-logo">
+      <img src="img/logo.png" alt="ULG" />
+      <span>مدينة بليتو</span>
+    </div>
+    <ul class="urls">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="register.html">إنشاء حساب</a></li>
+    </ul>
+  </nav>
+
+  <div id="notification"></div>
+
+  <section id="Authorize">
+    <div class="ulg-login">
+      <div class="login-heading">
+        <span>تسجيل دخول</span>
+      </div>
+      <form id="Auth">
+        <div class="login-data">
+          <input type="text" id="username" name="username" placeholder="اسم المستخدم" required />
+        </div>
+        <div class="login-data">
+          <input type="password" id="password" name="password" placeholder="كلمة المرور" required />
+        </div>
+        <div class="auth-btn">
+          <button type="submit">دخول</button>
+        </div>
+      </form>
+      <div class="extra-links">
+        <a href="register.html">إنشاء حساب جديد</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    $("#Auth").submit((e) => {
+      e.preventDefault();
+      let username = $("#username").val();
+      let password = $("#password").val();
+
+      $.ajax({
+        url: "functions.php",
+        method: "POST",
+        data: { login: true, username, password },
+        success: function (res) {
+          if (res.Success) {
+            toast("Success", res.msg);
+            setTimeout(() => window.location.href = "index.html", 2000);
+          } else if (res.error) {
+            toast("Error", res.msg);
+          }
+        }
+      });
+    });
+
+    function toast(type, text) {
+      let icon = type === "Success" ? "check-circle-fill" : "ban";
+      let color = type === "Success" ? "#9000FF" : "#f50e0e";
+      let toast = `
+        <div class="Not">
+          <div class="icon"><i class="bi bi-${icon}"></i></div>
+          <div class="msg">
+            <span>${type}</span>
+            <p>${text}</p>
+          </div>
+        </div>`;
+      $("#notification").html(toast);
+      setTimeout(() => $("#notification").html(""), 3000);
+    }
+  </script>
+</body>
+</html>

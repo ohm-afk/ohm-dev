@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#16181D">
+    <meta name="description" content="أهلا وسهلا في مدينة بليتو، أول سيرفر أردني في الشرق الأوسط بجودة عالية وأسلوب لعب جديد على MTA.">
+    <title>مدينة بليتو | تسجيل حساب جديد</title>
+    <link rel="icon" href="img/logo.png">
+
+    <!-- الخطوط -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- أيقونات -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- تنسيقات -->
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Tajawal', sans-serif;
+            background: #16181D;
+            color: #fff;
+        }
+
+        /* شريط التنقل */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #1e2026;
+            padding: 1rem 2rem;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.5);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .ulg-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .ulg-logo img {
+            width: 40px;
+            height: 40px;
+        }
+
+        .ulg-logo span {
+            font-weight: bold;
+            font-size: 1.3rem;
+            color: #9000FF;
+        }
+
+        .urls {
+            display: flex;
+            gap: 1.5rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .urls a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .urls a:hover {
+            color: #9000FF;
+        }
+
+        /* نموذج التسجيل */
+        .register-container {
+            max-width: 420px;
+            margin: 4rem auto;
+            background: #1e2026;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+        }
+
+        .register-container h2 {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            color: #9000FF;
+        }
+
+        .register-container form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .register-container input {
+            padding: 0.9rem;
+            border: none;
+            border-radius: 8px;
+            background: #2a2d35;
+            color: #fff;
+            font-size: 1rem;
+        }
+
+        .register-container input:focus {
+            outline: 2px solid #9000FF;
+        }
+
+        .register-container button {
+            padding: 1rem;
+            border: none;
+            border-radius: 8px;
+            background: #9000FF;
+            color: #fff;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .register-container button:hover {
+            background: #b14dff;
+        }
+
+        .register-container p {
+            text-align: center;
+            margin-top: 1rem;
+            color: #aaa;
+        }
+
+        .register-container p a {
+            color: #9000FF;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* فوتر */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: #1e2026;
+            color: #aaa;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #9000FF;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- شريط التنقل -->
+    <nav>
+        <div class="ulg-logo">
+            <img src="img/logo.png" alt="شعار مدينة بليتو">
+            <span>مدينة بليتو</span>
+        </div>
+
+        <ul class="urls">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="Privacy_Statement.html">القوانين</a></li>
+            <li><a href="https://discord.gg/udwFF9EQ4M" target="_blank">الديسكورد</a></li>
+            <li><a href="login.html">تسجيل دخول</a></li>
+        </ul>
+    </nav>
+
+    <!-- نموذج التسجيل -->
+    <div class="register-container">
+        <h2>تسجيل حساب جديد</h2>
+        <form action="backend/register.php" method="POST">
+            <input type="text" name="username" placeholder="اسم المستخدم" required>
+            <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+            <input type="password" name="password" placeholder="كلمة المرور" required>
+            <input type="password" name="confirm_password" placeholder="تأكيد كلمة المرور" required>
+            <button type="submit">تسجيل</button>
+        </form>
+        <p>لديك حساب بالفعل؟ <a href="login.html">تسجيل دخول</a></p>
+    </div>
+
+    <!-- الفوتر -->
+    <footer>
+        <p>© 2025 جميع الحقوق محفوظة | مدينة بليتو</p>
+        <p>برعاية <a href="#">الفريق الأردني</a></p>
+    </footer>
+
+</body>
+</html>
